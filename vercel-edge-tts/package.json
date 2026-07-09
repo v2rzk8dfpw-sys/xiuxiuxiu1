@@ -1,0 +1,10 @@
+{
+  "name": "edge-tts-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "微软 Edge TTS 代理 - Vercel Serverless Function（国内可访问）",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
